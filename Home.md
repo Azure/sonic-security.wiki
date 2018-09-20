@@ -45,6 +45,5 @@ Public slack: [sonicswitch.slack.com](sonicswitch.slack.com), channel: security
 Private email: [sonic-security@googlegroups.com](sonic-security@googlegroups.com)
 (for private security issues)
  
-Subscribe to email for security announcement: [sonic-security-announce@googlegroups.com](sonic-security-announce@googlegroups.com
-)
+Subscribe to email for security announcement: [sonic-security-announce@googlegroups.com](https://groups.google.com/forum/#!forum/sonic-security-announce)
 ***
