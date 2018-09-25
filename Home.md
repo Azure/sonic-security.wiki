@@ -21,7 +21,7 @@
 
 Meeting access information 
 
-Weekly on Wednesday 5pm PDT 
+Weekly on Wednesday 5:45pm PDT 
 
 Skype information:
 [https://meet.lync.com/microsoft/xinxliu/SQBG0HJ9](https://meet.lync.com/microsoft/xinxliu/SQBG0HJ9)
