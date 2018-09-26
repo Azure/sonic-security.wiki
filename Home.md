@@ -31,6 +31,10 @@ To join via phone :
 	+1.408.740.7256 (US (San Jose))  
 	+1.888.240.2560 (US Toll Free)  
 	+1.408.317.9253 (US (Primary, San Jose))   
+
+	+86.10.8783.3402 (China (Mandarin))  
+	+86.400.120.2896 (China (National)) 
+ 
 	(see all numbers - http://bluejeans.com/premium-numbers)   
 
 2)  Enter Conference ID : 757307251
