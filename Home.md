@@ -13,7 +13,7 @@
 ## SONiC release checklist
 [SONiC release checklist](https://github.com/Azure/sonic-security/blob/master/sonic-release-checklist.md)
 
-## SONiC dependency tracker
+## SONiC dependency tracker (updated weekly)
 [SONiC dependency tracker](https://github.com/Azure/sonic-security/blob/master/sonic-dependency-track.md)
 
 ***
